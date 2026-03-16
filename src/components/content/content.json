@@ -1,0 +1,13 @@
+{
+  "collectionName": "components_content_contents",
+  "info": {
+    "displayName": "content",
+    "icon": "briefcase"
+  },
+  "options": {},
+  "attributes": {
+    "content_rich": {
+      "type": "blocks"
+    }
+  }
+}

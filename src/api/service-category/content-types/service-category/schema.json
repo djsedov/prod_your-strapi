@@ -1,0 +1,89 @@
+{
+  "kind": "collectionType",
+  "collectionName": "service_categories",
+  "info": {
+    "singularName": "service-category",
+    "pluralName": "service-categories",
+    "displayName": "ServiceCategory",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "seo_title": {
+      "type": "string"
+    },
+    "seo_description": {
+      "type": "text"
+    },
+    "seo_canonical": {
+      "type": "string"
+    },
+    "seo_noindex": {
+      "type": "boolean",
+      "default": false
+    },
+    "lead": {
+      "type": "text"
+    },
+    "badges": {
+      "type": "json"
+    },
+    "cta_text": {
+      "type": "string"
+    },
+    "process_steps": {
+      "type": "json"
+    },
+    "faq": {
+      "type": "json"
+    },
+    "services": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::service.service",
+      "mappedBy": "service_category"
+    },
+    "content": {
+      "type": "richtext"
+    },
+    "process_title": {
+      "type": "string"
+    },
+    "process_text": {
+      "type": "string"
+    },
+    "price_desc": {
+      "type": "json"
+    },
+    "additional_content": {
+      "type": "richtext"
+    },
+    "price_chip": {
+      "type": "string"
+    },
+    "price_title": {
+      "type": "string"
+    },
+    "service_title": {
+      "type": "string"
+    },
+    "service_chip": {
+      "type": "string"
+    },
+    "h1": {
+      "type": "string"
+    },
+    "lead_badge": {
+      "type": "richtext"
+    }
+  }
+}

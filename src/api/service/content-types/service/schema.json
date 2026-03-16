@@ -1,0 +1,131 @@
+{
+  "kind": "collectionType",
+  "collectionName": "services",
+  "info": {
+    "singularName": "service",
+    "pluralName": "services",
+    "displayName": "Service",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "slug": {
+      "type": "string"
+    },
+    "seo_title": {
+      "type": "string"
+    },
+    "seo_description": {
+      "type": "text"
+    },
+    "seo_canonical": {
+      "type": "string"
+    },
+    "seo_noindex": {
+      "type": "boolean",
+      "default": false
+    },
+    "lead": {
+      "type": "text"
+    },
+    "short": {
+      "type": "text"
+    },
+    "description": {
+      "type": "richtext"
+    },
+    "price_from": {
+      "type": "string"
+    },
+    "time_from": {
+      "type": "string"
+    },
+    "options": {
+      "type": "json"
+    },
+    "tasks": {
+      "type": "json"
+    },
+    "task_items": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::service-task.service-task",
+      "inversedBy": "services"
+    },
+    "requirements": {
+      "type": "json"
+    },
+    "includes": {
+      "type": "json"
+    },
+    "packages": {
+      "type": "json"
+    },
+    "faq": {
+      "type": "json"
+    },
+    "samples": {
+      "type": "json"
+    },
+    "related": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::service.service"
+    },
+    "parts": {
+      "type": "richtext"
+    },
+    "original_scan": {
+      "type": "richtext"
+    },
+    "owner_presence": {
+      "type": "richtext"
+    },
+    "notary_features": {
+      "type": "richtext"
+    },
+    "mistakes": {
+      "type": "richtext"
+    },
+    "validity": {
+      "type": "richtext"
+    },
+    "extra_requirements": {
+      "type": "richtext"
+    },
+    "service_category": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::service-category.service-category",
+      "inversedBy": "services"
+    },
+    "languages": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::language.language",
+      "inversedBy": "services"
+    },
+    "languagetos": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::languageto.languageto",
+      "mappedBy": "services"
+    },
+    "type": {
+      "type": "string"
+    },
+    "popular": {
+      "type": "boolean",
+      "default": false
+    },
+    "yur": {
+      "type": "boolean"
+    }
+  }
+}

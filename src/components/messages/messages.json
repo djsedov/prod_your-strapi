@@ -1,0 +1,16 @@
+{
+  "collectionName": "components_messages_messages",
+  "info": {
+    "displayName": "messages",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "message": {
+      "type": "richtext"
+    },
+    "sender": {
+      "type": "string"
+    }
+  }
+}

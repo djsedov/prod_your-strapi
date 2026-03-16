@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "service_tasks",
+  "info": {
+    "singularName": "service-task",
+    "pluralName": "service-tasks",
+    "displayName": "Service Task",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "text"
+    },
+    "order": {
+      "type": "integer"
+    },
+    "services": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::service.service",
+      "mappedBy": "task_items"
+    }
+  }
+}
